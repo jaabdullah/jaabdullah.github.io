@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "method": "serpapi_google_scholar_author",
   "authorId": "t5EiMZoAAAAJ",
   "totals": {
-    "citationsAll": 3136,
-    "citationsSince": 3128,
+    "citationsAll": 3138,
+    "citationsSince": 3130,
     "hIndexAll": 32,
     "hIndexSince": 32,
     "i10IndexAll": 50,
@@ -17,7 +17,7 @@
     "2023": 114,
     "2024": 476,
     "2025": 1253,
-    "2026": 1161
+    "2026": 1163
   },
   "data": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "year": 2026,
-      "citations": 1161
+      "citations": 1163
     }
   ]
 }
