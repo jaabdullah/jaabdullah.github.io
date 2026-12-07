@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "method": "serpapi_google_scholar_author",
   "authorId": "t5EiMZoAAAAJ",
   "totals": {
-    "citationsAll": 3150,
-    "citationsSince": 3141,
-    "hIndexAll": 32,
-    "hIndexSince": 32,
+    "citationsAll": 3151,
+    "citationsSince": 3142,
+    "hIndexAll": 33,
+    "hIndexSince": 33,
     "i10IndexAll": 50,
     "i10IndexSince": 50
   },

@@ -11,16 +11,16 @@
   "topscinetUrl": "https://topscinet.com/",
   "citationsChartStartYear": 2020,
   "googleScholar": {
-    "citations": 3150,
-    "citationsSince": 3141,
+    "citations": 3151,
+    "citationsSince": 3142,
     "sinceYear": 2021,
-    "hIndex": 32,
-    "hIndexSince": 32,
+    "hIndex": 33,
+    "hIndexSince": 33,
     "i10Index": 50,
     "i10IndexSince": 50
   },
   "scopus": {
-    "citations": 2669,
+    "citations": 2670,
     "documents": 69,
     "hIndex": 31,
     "i10Index": null
