@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "method": "serpapi_google_scholar_author",
   "authorId": "t5EiMZoAAAAJ",
   "totals": {
-    "citationsAll": 3168,
-    "citationsSince": 3159,
+    "citationsAll": 3172,
+    "citationsSince": 3162,
     "hIndexAll": 33,
     "hIndexSince": 33,
     "i10IndexAll": 50,
@@ -13,11 +13,11 @@
   "citationsByYear": {
     "2020": 0,
     "2021": 31,
-    "2022": 69,
+    "2022": 70,
     "2023": 115,
     "2024": 476,
     "2025": 1092,
-    "2026": 1347
+    "2026": 1348
   },
   "data": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "year": 2022,
-      "citations": 69
+      "citations": 70
     },
     {
       "year": 2023,
@@ -46,7 +46,7 @@
     },
     {
       "year": 2026,
-      "citations": 1347
+      "citations": 1348
     }
   ]
 }
